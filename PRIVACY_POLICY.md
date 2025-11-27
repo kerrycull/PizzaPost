@@ -1,6 +1,6 @@
 # Privacy Policy for PizzaPost — AI Reply Generator
 
-**Last Updated:** [Date]
+**Last Updated:** 27-11-2025
 
 ## Overview
 
