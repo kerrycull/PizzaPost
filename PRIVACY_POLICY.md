@@ -39,7 +39,6 @@ PizzaPost ("we", "our", or "us") is committed to protecting your privacy. This P
 ### Required Permissions
 - **storage**: To save your settings and post history locally
 - **activeTab**: To read post content on X/Twitter pages
-- **scripting**: To inject the Generate button and interact with X/Twitter pages
 - **Host Permissions**: Access to x.com, twitter.com, and api.openai.com
 
 ## Data Security
